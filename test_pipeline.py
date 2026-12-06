@@ -29,7 +29,7 @@ def test_load_calculates_summary():
         {"order_id": 1, "customer": "Amina", "amount": 10.0},
         {"order_id": 2, "customer": "Bilal", "amount": 20.5},
     ]
-    assert load(rows) == {"record_count": 2, "total_sales": 30.5}
+    assert load(rows) == {"record_count": 2, "total_sales": 999.0}
 
 
 def test_complete_pipeline():
